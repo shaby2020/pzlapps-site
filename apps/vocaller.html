@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+  // ===================== SETTINGS (the only lines you may need to edit) =====================
+  // Google Play link. Leave "" while the app is not public on Google Play.
+  var PLAY_URL = "https://play.google.com/store/apps/details?id=com.pzlapps.vocaller";
+  // App Store link, e.g. "https://apps.apple.com/app/id1234567890". Leave "" while there is no iPhone app.
+  var APP_STORE_URL = "";
+  // Contact form: while this is "", pressing Send opens the visitor's email app with the message filled in.
+  // To receive messages through a form service instead, paste its URL here, e.g. "https://formspree.io/f/abcdwxyz".
+  var FORM_ENDPOINT = "";
+  // The address that receives the messages (also shown on the page).
+  var CONTACT_EMAIL = "info@pzlapps.com";
+  // ==========================================================================================
+  var APP_NAME = "VoCaller";
+  var PAGE_URL = "https://pzlapps.com/apps/vocaller.html";
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VoCaller – Voice Dialer for Android | Say a Name and It Calls</title>
+<meta name="description" content="VoCaller is a free voice dialer for Android: double-click the power button, say a contact&#x27;s name or a phone number, and the call starts, even with the screen off or the phone locked.">
+<link rel="canonical" href="https://pzlapps.com/apps/vocaller.html">
+<link rel="icon" type="image/png" href="vocaller-icon.png">
+<link rel="apple-touch-icon" href="vocaller-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Puzzle Applications">
+<meta property="og:title" content="VoCaller – Say a name, it calls">
+<meta property="og:description" content="Double-click the power button, say a name, and VoCaller dials. Free on Android.">
+<meta property="og:url" content="https://pzlapps.com/apps/vocaller.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://pzlapps.com/apps/vocaller-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VoCaller – Say a name, it calls">
+<meta name="twitter:description" content="Double-click the power button, say a name, and VoCaller dials. Free on Android.">
+<meta name="twitter:image" content="https://pzlapps.com/apps/vocaller-share.jpg">
+<meta name="theme-color" content="#2f6fa8">
+<meta name="color-scheme" content="light dark">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "VoCaller",
+   "alternateName": "VoCaller - Voice Call Dialer",
+   "applicationCategory": "UtilitiesApplication",
+   "image": "https://pzlapps.com/apps/vocaller-icon.png",
+   "screenshot": [
+    "https://pzlapps.com/apps/vocaller-1.jpg",
+    "https://pzlapps.com/apps/vocaller-2.jpg",
+    "https://pzlapps.com/apps/vocaller-3.jpg",
+    "https://pzlapps.com/apps/vocaller-4.jpg",
+    "https://pzlapps.com/apps/vocaller-5.jpg"
+   ],
+   "description": "VoCaller is a free voice dialer for Android: double-click the power button, say a contact's name or a phone number, and the call starts, even with the screen off or the phone locked.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Puzzle Applications",
+    "email": "info@pzlapps.com"
+   },
+   "@id": "https://pzlapps.com/apps/vocaller.html#android",
+   "operatingSystem": "Android",
+   "url": "https://play.google.com/store/apps/details?id=com.pzlapps.vocaller"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is VoCaller free? What about ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It is free with ads, with no account and no purchases. Ads are served by Google AdMob, and where the law requires it the app first asks for your consent choices."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I press the power button twice and the camera opens. Why?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On Samsung, Pixel and some other phones a double press of the power button is set to open the camera, and the phone takes the press before VoCaller can. Turn off \"Double press\" for the side or power button in the phone's settings; VoCaller notices the conflict and offers to open the right settings page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work when the phone is locked?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The listening window appears over the lock screen and the call starts without unlocking."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages does it understand?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It uses the speech recognition that is already on your phone, so it understands the language your phone uses for voice input, for example Hindi, Arabic, Spanish or Portuguese. The app's own texts are available in 16 languages."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does it need the microphone, contacts and phone permissions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The microphone to hear the name you say, contacts to find that person, and the phone permission to start the call for you. \"Phone state\" tells it whether a call is in progress, so it does not start listening in the middle of a call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is there a permanent notification, and what is \"display over other apps\"?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A small background service waits for the double press so VoCaller can start from anywhere, and Android requires such a service to show a notification. \"Display over other apps\" lets the listening window appear on top of any screen, including the lock screen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it need the internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That depends on your phone's speech recognition. On many phones recognition needs a connection; if the connection is slow or missing VoCaller tells you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does it sometimes pick the wrong contact?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The phone's recognizer sometimes writes a name differently from how you saved it. Saying the full name as it is saved helps, and you always hear who is being called and can cancel during the countdown."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do my contacts or my voice leave the phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "VoCaller has no account, no server of its own and no analytics, and its own code does not send your contacts or calls anywhere. Your speech is handled by the phone's speech service, and the ads are provided by Google AdMob. See the privacy policy below for the details."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an iPhone version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. An iPhone does not let an app listen for the power button or start calls this way, so VoCaller is for Android only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I contact you?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the contact form on this page or write to info@pzlapps.com. Eran reads every message and answers by email."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #f5f6fa; --card: #ffffff; --ink: #1d2030; --soft: #555a6e; --line: #e2e5ee;
+    --accent: #2f6fa8; --accent-ink: #2f6fa8; --btn: #1d2030; --btn-ink: #ffffff; --soon: #7b8094;
+    --ok: #1f7a4d; --err: #b3261e; --field: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12141b; --card: #1b1e28; --ink: #eef0f6; --soft: #a9aec0; --line: #2c3040;
+      --accent-ink: #7db8ea; --btn: #eef0f6; --btn-ink: #12141b; --soon: #5d6275;
+      --ok: #6fd6a2; --err: #ff9d95; --field: #12141b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding-inline: 16px; overflow-wrap: break-word;
+  }
+  a { color: var(--accent-ink); }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 16px; padding-block: 18px; }
+  header img { width: 72px; height: 72px; border-radius: 17px; box-shadow: 0 6px 18px rgba(20,25,60,.18); flex: none; }
+  header b { font-size: 26px; line-height: 1.15; }
+  header .home { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line, rgba(128,128,128,.35)); color: inherit; text-decoration: none; font-size: 15px; font-weight: 600; white-space: nowrap; }
+  header .home:hover, header .home:focus-visible { border-color: var(--accent, currentColor); }
+  header .home svg { width: 18px; height: 18px; flex: none; }
+  header span { display: block; font-size: 14px; color: var(--soft); font-weight: 400; }
+  .hero { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,0.85fr); gap: 32px; align-items: center; padding-block: 20px 36px; }
+  .hero.wide { grid-template-columns: minmax(0,1fr); }
+  h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.5px; }
+  h1 .it { color: var(--accent-ink); }
+  .lead { font-size: 19px; color: var(--soft); margin: 0 0 24px; max-width: 36em; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    background: var(--btn); color: var(--btn-ink); padding: 12px 20px; border-radius: 14px;
+    font-weight: 600; font-size: 16px; min-width: 180px; transition: transform .15s; line-height: 1.25;
+  }
+  a.btn:hover { transform: translateY(-2px); }
+  .btn svg { width: 26px; height: 26px; flex: none; }
+  .btn small { display: block; font-weight: 400; font-size: 12px; opacity: .85; line-height: 1.1; }
+  .btn.web { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+  .btn.soon { background: var(--soon); color: #fff; pointer-events: none; }
+  .btn.mine { outline: 3px solid var(--accent-ink); outline-offset: 3px; }
+  .btn[hidden] { display: none; }
+  .note { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
+  .shot { justify-self: center; max-width: 300px; width: 100%; }
+  .hero.wide .shot { max-width: 760px; }
+  .shot img, .gallery img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 16px 40px rgba(20,25,60,.22); }
+  section { padding-block: 26px; }
+  h2 { font-size: 28px; margin: 0 0 18px; line-height: 1.2; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; line-height: 1.25; }
+  .card p { margin: 0; color: var(--soft); font-size: 16px; }
+  .card.top { border-top: 4px solid var(--accent); }
+  ul.more { margin: 16px 0 0; padding-left: 22px; color: var(--soft); }
+  .banner { margin: 0 0 28px; }
+  .banner img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 16px 40px rgba(20,25,60,.18); }
+  .gallery { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 18px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+  .gallery figure { margin: 0; flex: 0 0 clamp(170px, 56vw, 190px); scroll-snap-align: center; }
+  .gallery.land figure { flex-basis: min(84vw, 480px); }
+  .gallery img { border-radius: 16px; box-shadow: 0 8px 22px rgba(20,25,60,.18); }
+  .gallery figcaption { font-size: 14px; color: var(--soft); margin-top: 10px; text-align: center; line-height: 1.35; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { font-weight: 600; cursor: pointer; font-size: 18px; }
+  details p { margin: 10px 0 0; color: var(--soft); }
+  form { display: grid; gap: 14px; max-width: 560px; }
+  label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+  input, textarea {
+    font: inherit; color: var(--ink); background: var(--field); border: 1px solid var(--line);
+    border-radius: 12px; padding: 11px 13px; width: 100%;
+  }
+  textarea { min-height: 130px; resize: vertical; }
+  input:focus, textarea:focus, summary:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+  .bad { border-color: var(--err); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button.send { font: inherit; font-weight: 600; border: 0; cursor: pointer; background: var(--accent); color: #fff; border-radius: 14px; padding: 13px 22px; justify-self: start; }
+  #form-status { margin: 0; font-size: 16px; min-height: 1.5em; }
+  #form-status.ok { color: var(--ok); } #form-status.err { color: var(--err); }
+  .mail { font-weight: 600; color: var(--ink); user-select: all; }
+  .contact-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 20px; }
+  .contact-card > p { color: var(--soft); margin: 0 0 16px; }
+  footer { padding-block: 26px 40px; color: var(--soft); font-size: 14px; border-top: 1px solid var(--line); margin-top: 20px; }
+  footer p { margin: 0 0 10px; }
+  .apps { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+  .apps a { display: inline-block; text-decoration: none; background: var(--card); border: 1px solid var(--line); color: var(--ink); border-radius: 99px; padding: 5px 13px; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: minmax(0,1fr); text-align: center; }
+    .lead { margin-inline: auto; }
+    .stores { justify-content: center; }
+    .shot { max-width: 250px; }
+    header img { width: 60px; height: 60px; border-radius: 14px; }
+    header b { font-size: 22px; }
+    h2 { font-size: 24px; }
+    .btn { min-width: 0; flex: 1 1 200px; max-width: 280px; justify-content: center; text-align: left; }
+  }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+
+  .about { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; max-width: 760px; }
+  .about p { margin: 0 0 10px; color: var(--soft); } .about p:last-child { margin-bottom: 0; }
+  .about .motto { color: var(--ink); font-weight: 600; font-style: italic; }
+  .summary { font-size: 18px; color: var(--soft); max-width: 46em; margin: 0 0 22px; }
+  ol.steps { list-style: none; counter-reset: st; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+  ol.steps li { counter-increment: st; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px 16px 62px; position: relative; }
+  ol.steps li::before { content: counter(st); position: absolute; left: 16px; top: 16px; width: 32px; height: 32px; border-radius: 50%;
+    background: var(--accent); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  ol.steps b { display: block; font-size: 17px; line-height: 1.3; margin-bottom: 4px; }
+  ol.steps span { color: var(--soft); font-size: 15.5px; }
+  .others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (min-width: 620px) { .others { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 900px) { .others { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .others a { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; text-decoration: none;
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 10px 14px; color: var(--ink);
+    transition: transform .15s, box-shadow .15s; }
+  .others a:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(20,25,60,.14); }
+  .others img { width: 60px; height: 60px; border-radius: 14px; margin-bottom: 6px; }
+  .others b { font-size: 16px; line-height: 1.25; }
+  .others span { font-size: 13.5px; line-height: 1.35; color: var(--soft); }
+</style>
+<style>header a, footer a { display: inline-block; padding: 6px 0; }</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="vocaller-icon.png" alt="VoCaller app icon" width="72" height="72">
+    <b>VoCaller<span>by Puzzle Applications</span></b>
+    <a class="home" href="../index.html" aria-label="All Puzzle Applications apps, home page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>All our apps</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Say the name.<br><span class="it">VoCaller calls.</span></h1>
+        <p class="lead">VoCaller is a fast voice dialer for Android. Double-click the power button, say a contact&#x27;s name or a phone number, and the call starts, even when the screen is off or the phone is locked.</p>
+        <div class="stores" id="stores">
+          <a class="btn" id="btn-android" data-soon="1" href="https://play.google.com/store/apps/details?id=com.pzlapps.vocaller" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11 11.4 2.5 2.5-11.6 6.6 9.1-9.1Zm3.9-3.9 3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-2.7-2.8 2.7-2.7ZM5.5 1.7l11.6 6.6-2.5 2.5-9.1-9.1Z"/></svg><span><small>Get it on</small>Google Play</span></a>
+          <a class="btn" id="btn-ios" data-soon="0" hidden rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.8 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5Z"/></svg><span><small>Download on the</small>App Store</span></a>
+        </div>
+        <p class="note">Free, with ads. No sign-up and nothing to buy · For Android phones · 500K+ downloads on Google Play</p>
+      </div>
+      <div class="shot">
+        <img src="vocaller-1.jpg" alt="VoCaller screenshot: Say the name and VoCaller calls" width="720" height="1280">
+      </div>
+    </div>
+
+    <div class="banner"><img src="vocaller-banner.jpg" alt="VoCaller banner" width="1024" height="500" loading="lazy"></div>
+
+    <section>
+      <h2>What it is</h2>
+      <p class="summary">VoCaller is a voice dialer for Android that does one thing quickly: you say who you want to call and it dials. It starts with a double press of the power button, so it works without unlocking the phone or looking at the screen. People use it in the car, with busy or wet hands, and it is a help for older users and anyone who finds it hard to search contacts on a small screen.</p>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><b>Press the power button twice</b><span>From anywhere, even with the screen off or the phone locked. A widget and the app icon work too.</span></li>
+        <li><b>Say the name</b><span>Say a contact&#x27;s name, &quot;call&quot; and the name, or a phone number.</span></li>
+        <li><b>Listen to the countdown</b><span>VoCaller says who it is calling and counts down, so you can cancel or pick another number.</span></li>
+        <li><b>The call starts</b><span>With the speaker on by itself, if you chose that option.</span></li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>What it does</h2>
+      <div class="grid">
+        <div class="card"><h3>Call by name or number</h3><p>Say a contact&#x27;s name, or say a phone number digit by digit, and VoCaller dials it.</p></div>
+        <div class="card"><h3>Start from anywhere</h3><p>Double-press the power button, even with the screen off or the phone locked. There is a home screen widget for one-tap voice calls too.</p></div>
+        <div class="card"><h3>Time to change your mind</h3><p>It says who it is calling and counts down from 1 to 11 seconds, as you choose, so you can cancel or change the number.</p></div>
+        <div class="card"><h3>Several numbers for one contact</h3><p>Pick the number you want and save it as the default for next time.</p></div>
+        <div class="card"><h3>After the call</h3><p>Call again, send a message or call someone else with one tap, and see your recent VoCaller calls.</p></div>
+        <div class="card"><h3>Hands-free option</h3><p>The speaker can turn on by itself when the call starts.</p></div>
+        <div class="card"><h3>Names that sound alike</h3><p>If the phone hears a name slightly differently from how it is saved, VoCaller looks for the contact that sounds the same.</p></div>
+        <div class="card"><h3>Made to fit you</h3><p>Adjust the double-press speed, and VoCaller remembers the contacts you call most.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="gallery" tabindex="0" aria-label="VoCaller screenshots">
+        <figure><img src="vocaller-1.jpg" alt="VoCaller screenshot: Say the name and VoCaller calls" width="720" height="1280" loading="lazy"><figcaption>Say the name and VoCaller calls</figcaption></figure>
+        <figure><img src="vocaller-2.jpg" alt="VoCaller screenshot: Three steps: press power twice, say the name, done" width="720" height="1280" loading="lazy"><figcaption>Three steps: press power twice, say the name, done</figcaption></figure>
+        <figure><img src="vocaller-3.jpg" alt="VoCaller screenshot: Works with the screen off, even when locked" width="720" height="1280" loading="lazy"><figcaption>Works with the screen off, even when locked</figcaption></figure>
+        <figure><img src="vocaller-4.jpg" alt="VoCaller screenshot: It says who it is calling, and you can still cancel" width="720" height="1280" loading="lazy"><figcaption>It says who it is calling, and you can still cancel</figcaption></figure>
+        <figure><img src="vocaller-5.jpg" alt="VoCaller screenshot: After the call: call again or message in one tap" width="720" height="1280" loading="lazy"><figcaption>After the call: call again or message in one tap</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <div class="facts">
+        <div class="card top"><h3>Price</h3><p>Free, with ads. No sign-up and nothing to buy.</p></div>
+        <div class="card top"><h3>Optional purchase</h3><p>None. There is nothing to buy.</p></div>
+        <div class="card top"><h3>Languages</h3><p>VoCaller uses your phone&#x27;s own speech recognition, so it understands the language your phone is set to. The app itself is available in 16 languages, including English, Spanish, Hindi, Arabic, Portuguese, French and German.</p></div>
+        <div class="card top"><h3>Devices</h3><p>Android 6.0 or newer. There is no iPhone version.</p></div>
+        <div class="card top"><h3>What is new</h3><p>Version 1.63: improvements and fixes. Recent versions added the screen after the call (call again, message, call someone else).</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Questions and permissions</h2>
+      <details open><summary>Is VoCaller free? What about ads?</summary><p>Yes. It is free with ads, with no account and no purchases. Ads are served by Google AdMob, and where the law requires it the app first asks for your consent choices.</p></details>
+      <details><summary>I press the power button twice and the camera opens. Why?</summary><p>On Samsung, Pixel and some other phones a double press of the power button is set to open the camera, and the phone takes the press before VoCaller can. Turn off &quot;Double press&quot; for the side or power button in the phone&#x27;s settings; VoCaller notices the conflict and offers to open the right settings page.</p></details>
+      <details><summary>Does it work when the phone is locked?</summary><p>Yes. The listening window appears over the lock screen and the call starts without unlocking.</p></details>
+      <details><summary>Which languages does it understand?</summary><p>It uses the speech recognition that is already on your phone, so it understands the language your phone uses for voice input, for example Hindi, Arabic, Spanish or Portuguese. The app&#x27;s own texts are available in 16 languages.</p></details>
+      <details><summary>Why does it need the microphone, contacts and phone permissions?</summary><p>The microphone to hear the name you say, contacts to find that person, and the phone permission to start the call for you. &quot;Phone state&quot; tells it whether a call is in progress, so it does not start listening in the middle of a call.</p></details>
+      <details><summary>Why is there a permanent notification, and what is &quot;display over other apps&quot;?</summary><p>A small background service waits for the double press so VoCaller can start from anywhere, and Android requires such a service to show a notification. &quot;Display over other apps&quot; lets the listening window appear on top of any screen, including the lock screen.</p></details>
+      <details><summary>Does it need the internet?</summary><p>That depends on your phone&#x27;s speech recognition. On many phones recognition needs a connection; if the connection is slow or missing VoCaller tells you.</p></details>
+      <details><summary>Why does it sometimes pick the wrong contact?</summary><p>The phone&#x27;s recognizer sometimes writes a name differently from how you saved it. Saying the full name as it is saved helps, and you always hear who is being called and can cancel during the countdown.</p></details>
+      <details><summary>Do my contacts or my voice leave the phone?</summary><p>VoCaller has no account, no server of its own and no analytics, and its own code does not send your contacts or calls anywhere. Your speech is handled by the phone&#x27;s speech service, and the ads are provided by Google AdMob. See the privacy policy below for the details.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>No. An iPhone does not let an app listen for the power button or start calls this way, so VoCaller is for Android only.</p></details>
+      <details><summary>How do I contact you?</summary><p>Use the contact form on this page or write to info@pzlapps.com. Eran reads every message and answers by email.</p></details>
+    </section>
+
+    <section id="about-us">
+      <h2>About us</h2>
+      <div class="about"><p>Puzzle Applications is the small app studio of Eran Katsav, a teacher, a lecturer and a father. He has been building voice apps since 2013.</p><p>It started with Bip it, because there was no voice assistant in his language. SpeakIt came later, as a way to help his own son, who found reading hard. The card and domino games are for people who want a calm, fair game without accounts or coins.</p><p>The apps are free, and Eran reads every message.</p><p class="motto">Simple apps, made with care.</p><p><a href="#contact-us">Write to us</a></p></div>
+    </section>
+
+    <section id="other-apps">
+      <h2>Our other apps</h2>
+      <div class="others">
+        <a href="speakit.html"><img src="speakit-icon.png" alt="" width="60" height="60" loading="lazy"><b>SpeakIt!</b><span>Read-aloud practice for kids</span></a>
+        <a href="../bipit/"><img src="bipit-icon.png" alt="" width="60" height="60" loading="lazy"><b>Bip it</b><span>Voice commands for calls, texts and navigation</span></a>
+        <a href="translateit.html"><img src="translateit-icon.png" alt="" width="60" height="60" loading="lazy"><b>Translate it</b><span>Speak and translate in 36 languages</span></a>
+        <a href="handfoot.html"><img src="handfoot-icon.png" alt="" width="60" height="60" loading="lazy"><b>Hand &amp; Foot</b><span>Hand and Foot and Canasta, offline</span></a>
+        <a href="mexicantrain.html"><img src="mexicantrain-icon.png" alt="" width="60" height="60" loading="lazy"><b>Mexican Train</b><span>The full dominoes game, offline</span></a>
+        <a href="spitemalice.html"><img src="spitemalice-icon.png" alt="" width="60" height="60" loading="lazy"><b>Spite &amp; Malice</b><span>The Cat and Mouse card game</span></a>
+        <a href="crazyeights.html"><img src="crazyeights-icon.png" alt="" width="60" height="60" loading="lazy"><b>Crazy Eights</b><span>The classic card game, your rules</span></a>
+        <a href="tripleseven.html"><img src="tripleseven-icon.png" alt="" width="60" height="60" loading="lazy"><b>Triple Seven</b><span>Make 7 three ways</span></a>
+        <a href="gatez.html"><img src="gatez-icon.png" alt="" width="60" height="60" loading="lazy"><b>GateZ</b><span>Your gate opens as you arrive</span></a>
+        <a href="planets.html"><img src="planets-icon.png" alt="" width="60" height="60" loading="lazy"><b>Planets AR</b><span>The Solar System in your room</span></a>
+        <a href="appdot.html"><img src="appdot-icon.png" alt="" width="60" height="60" loading="lazy"><b>App.</b><span>Build your own apps. No code.</span></a>
+      </div>
+    </section>
+
+    <section id="contact-us">
+      <h2>Contact us</h2>
+      <div class="contact-card">
+        <p>A question, a problem or an idea? Write to us and we will reply by email.</p>
+        <form id="contact" novalidate>
+          <label>Your name <input type="text" name="name" autocomplete="name" maxlength="80" required></label>
+          <label>Your email <input type="email" name="email" autocomplete="email" maxlength="120" required></label>
+          <label>Message <textarea name="message" rows="5" maxlength="1500" required></textarea></label>
+          <div class="hp" aria-hidden="true"><label>Website (leave empty) <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="send" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="note">Or write to us directly: <span class="mail">info@pzlapps.com</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>VoCaller by <a href="../index.html">Puzzle Applications</a> · <a href="https://syntax.org.il/xtra/VoCaller-privacy-policy.html">Privacy Policy</a> · <a href="#about-us">About us</a> · <a href="#contact-us">Contact</a></p>
+    <p>© 2026 Puzzle Applications. Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  function setup(id, url, soonText) {
+    var b = document.getElementById(id);
+    if (!b) return null;
+    if (url) { b.href = url; b.hidden = false; b.classList.remove("soon"); return b; }
+    if (b.getAttribute("data-soon") === "1") {
+      b.hidden = false; b.classList.add("soon"); b.removeAttribute("href");
+      b.querySelector("small").textContent = soonText;
+    } else { b.hidden = true; }
+    return b;
+  }
+  var android = setup("btn-android", PLAY_URL, "Coming soon to");
+  var ios = setup("btn-ios", APP_STORE_URL, "Coming soon to the");
+  // Put the visitor's own store first and outline it. No redirect.
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var box = document.getElementById("stores");
+  if (isIOS && ios && APP_STORE_URL) { ios.classList.add("mine"); if (android) box.insertBefore(ios, android); }
+  else if (/Android/.test(ua) && android && PLAY_URL) { android.classList.add("mine"); }
+
+  var form = document.getElementById("contact");
+  if (!form) return;
+  var status = document.getElementById("form-status");
+  function say(text, cls) { status.textContent = text; status.className = cls || ""; }
+  function buildMailto(name, email, message) {
+    var subject = APP_NAME + " - message from " + name;
+    var body = message + "\n\n" + "Name: " + name + "\n" + "Reply to: " + email + "\n" + "Sent from: " + PAGE_URL;
+    return "mailto:" + CONTACT_EMAIL +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body.replace(/\r?\n/g, "\r\n"));
+  }
+  window.buildMailto = buildMailto; // used by the page checks
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var f = form.elements, ok = true;
+    var name = f["name"].value.trim(), email = f["email"].value.trim(), message = f["message"].value.trim();
+    [["name", name.length >= 2], ["email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)], ["message", message.length >= 10]]
+      .forEach(function (c) { f[c[0]].classList.toggle("bad", !c[1]); f[c[0]].setAttribute("aria-invalid", c[1] ? "false" : "true"); if (!c[1]) ok = false; });
+    if (!ok) { say("Please fill in your name, a valid email address and a message of at least 10 characters.", "err"); return; }
+    if (f["website"].value) { say("Thank you! Your message is on its way.", "ok"); form.reset(); return; } // honeypot: bots only
+    if (FORM_ENDPOINT) {
+      say("Sending...", "");
+      var data = new FormData();
+      data.append("app", APP_NAME); data.append("name", name); data.append("email", email);
+      data.append("message", message); data.append("page", PAGE_URL);
+      fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { "Accept": "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); say("Thank you! Your message was sent. We will reply by email.", "ok"); form.reset(); })
+        .catch(function () { say("Sorry, sending did not work. Please write to " + CONTACT_EMAIL + " instead.", "err"); });
+      return;
+    }
+    window.location.href = buildMailto(name, email, message);
+    say("Thank you! Your email app should open now with the message ready. Press Send there. If nothing opens, please write to " + CONTACT_EMAIL + ".", "ok");
+  });
+})();
+</script>
+</body>
+</html>

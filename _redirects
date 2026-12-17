@@ -1,0 +1,5 @@
+https://pzlapps.netlify.app/*  https://pzlapps.com/:splat  301!
+/apps/bipit.html   /bipit/   301
+/apps/bipit/       /bipit/   301
+/bipit             /bipit/   301
+/apps/:slug/       /apps/:slug.html   301

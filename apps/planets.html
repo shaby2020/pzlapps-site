@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+  // ===================== SETTINGS (the only lines you may need to edit) =====================
+  // Google Play link. Leave "" while the app is not public on Google Play.
+  var PLAY_URL = "";
+  // App Store link, e.g. "https://apps.apple.com/app/id1234567890". Leave "" while there is no iPhone app.
+  var APP_STORE_URL = "https://apps.apple.com/app/id1521122945";
+  // Contact form: while this is "", pressing Send opens the visitor's email app with the message filled in.
+  // To receive messages through a form service instead, paste its URL here, e.g. "https://formspree.io/f/abcdwxyz".
+  var FORM_ENDPOINT = "";
+  // The address that receives the messages (also shown on the page).
+  var CONTACT_EMAIL = "info@pzlapps.com";
+  // ==========================================================================================
+  var APP_NAME = "Planets AR";
+  var PAGE_URL = "https://pzlapps.com/apps/planets.html";
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planets AR – The Solar System in Your Room | 3D Planets for iPhone and iPad</title>
+<meta name="description" content="Planets AR puts the Sun and all eight planets in your room in augmented reality: watch them orbit, pinch to resize and walk around them. For iPhone and iPad.">
+<link rel="canonical" href="https://pzlapps.com/apps/planets.html">
+<link rel="icon" type="image/png" href="planets-icon.png">
+<link rel="apple-touch-icon" href="planets-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Puzzle Applications">
+<meta property="og:title" content="Planets AR – The Solar System in your room">
+<meta property="og:description" content="Place the Sun and all eight planets in your room in AR. Free on iPhone and iPad.">
+<meta property="og:url" content="https://pzlapps.com/apps/planets.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://pzlapps.com/apps/planets-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planets AR – The Solar System in your room">
+<meta name="twitter:description" content="Place the Sun and all eight planets in your room in AR. Free on iPhone and iPad.">
+<meta name="twitter:image" content="https://pzlapps.com/apps/planets-share.jpg">
+<meta name="theme-color" content="#5a44c4">
+<meta name="color-scheme" content="light dark">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "Planets AR",
+   "alternateName": "Planets AR: Solar System 3D",
+   "applicationCategory": "EducationalApplication",
+   "image": "https://pzlapps.com/apps/planets-icon.png",
+   "screenshot": [
+    "https://pzlapps.com/apps/planets-1.jpg",
+    "https://pzlapps.com/apps/planets-2.jpg",
+    "https://pzlapps.com/apps/planets-3.jpg",
+    "https://pzlapps.com/apps/planets-4.jpg",
+    "https://pzlapps.com/apps/planets-5.jpg"
+   ],
+   "description": "Planets AR puts the Sun and all eight planets in your room in augmented reality: watch them orbit, pinch to resize and walk around them. For iPhone and iPad.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Puzzle Applications",
+    "email": "info@pzlapps.com"
+   },
+   "@id": "https://pzlapps.com/apps/planets.html#ios",
+   "operatingSystem": "iOS",
+   "url": "https://apps.apple.com/app/id1521122945"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it free? What about ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It is free and there is nothing to buy. It shows a banner, and sometimes a full-screen ad when you reset or change mode. Ads are provided by Google AdMob."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which devices does it work on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An iPhone or iPad with iOS 16 or newer that supports ARKit (augmented reality)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does it need the camera?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Augmented reality shows the planets on top of the live camera picture of your room. The app's own code does not save the picture or send it anywhere."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "The planets do not appear. What should I do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Move the device slowly so it can find a flat surface, and make sure the room is well lit. A plain, shiny or very dark floor is harder to detect."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are the sizes and distances real?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sizes and distances are scaled down so the whole Solar System fits in your room."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it need the internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The planets are inside the app, and the app has no network code of its own. The ads, provided by Google AdMob, use the connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it in class?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It is a simple way to show the planets side by side; place the Solar System on a table and let pupils walk around it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an Android version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Planets AR is for iPhone and iPad only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I contact you?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the contact form on this page or write to info@pzlapps.com. Eran reads every message and answers by email."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #f5f6fa; --card: #ffffff; --ink: #1d2030; --soft: #555a6e; --line: #e2e5ee;
+    --accent: #5a44c4; --accent-ink: #5a44c4; --btn: #1d2030; --btn-ink: #ffffff; --soon: #7b8094;
+    --ok: #1f7a4d; --err: #b3261e; --field: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12141b; --card: #1b1e28; --ink: #eef0f6; --soft: #a9aec0; --line: #2c3040;
+      --accent-ink: #b3a4ff; --btn: #eef0f6; --btn-ink: #12141b; --soon: #5d6275;
+      --ok: #6fd6a2; --err: #ff9d95; --field: #12141b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding-inline: 16px; overflow-wrap: break-word;
+  }
+  a { color: var(--accent-ink); }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 16px; padding-block: 18px; }
+  header img { width: 72px; height: 72px; border-radius: 17px; box-shadow: 0 6px 18px rgba(20,25,60,.18); flex: none; }
+  header b { font-size: 26px; line-height: 1.15; }
+  header .home { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line, rgba(128,128,128,.35)); color: inherit; text-decoration: none; font-size: 15px; font-weight: 600; white-space: nowrap; }
+  header .home:hover, header .home:focus-visible { border-color: var(--accent, currentColor); }
+  header .home svg { width: 18px; height: 18px; flex: none; }
+  header span { display: block; font-size: 14px; color: var(--soft); font-weight: 400; }
+  .hero { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,0.85fr); gap: 32px; align-items: center; padding-block: 20px 36px; }
+  .hero.wide { grid-template-columns: minmax(0,1fr); }
+  h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.5px; }
+  h1 .it { color: var(--accent-ink); }
+  .lead { font-size: 19px; color: var(--soft); margin: 0 0 24px; max-width: 36em; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    background: var(--btn); color: var(--btn-ink); padding: 12px 20px; border-radius: 14px;
+    font-weight: 600; font-size: 16px; min-width: 180px; transition: transform .15s; line-height: 1.25;
+  }
+  a.btn:hover { transform: translateY(-2px); }
+  .btn svg { width: 26px; height: 26px; flex: none; }
+  .btn small { display: block; font-weight: 400; font-size: 12px; opacity: .85; line-height: 1.1; }
+  .btn.web { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+  .btn.soon { background: var(--soon); color: #fff; pointer-events: none; }
+  .btn.mine { outline: 3px solid var(--accent-ink); outline-offset: 3px; }
+  .btn[hidden] { display: none; }
+  .note { font-size: 14px; color: var(--soft); margin: 14px 0 0; }
+  .shot { justify-self: center; max-width: 300px; width: 100%; }
+  .hero.wide .shot { max-width: 760px; }
+  .shot img, .gallery img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 16px 40px rgba(20,25,60,.22); }
+  section { padding-block: 26px; }
+  h2 { font-size: 28px; margin: 0 0 18px; line-height: 1.2; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; line-height: 1.25; }
+  .card p { margin: 0; color: var(--soft); font-size: 16px; }
+  .card.top { border-top: 4px solid var(--accent); }
+  ul.more { margin: 16px 0 0; padding-left: 22px; color: var(--soft); }
+  .banner { margin: 0 0 28px; }
+  .banner img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 16px 40px rgba(20,25,60,.18); }
+  .gallery { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 18px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+  .gallery figure { margin: 0; flex: 0 0 clamp(170px, 56vw, 190px); scroll-snap-align: center; }
+  .gallery.land figure { flex-basis: min(84vw, 480px); }
+  .gallery img { border-radius: 16px; box-shadow: 0 8px 22px rgba(20,25,60,.18); }
+  .gallery figcaption { font-size: 14px; color: var(--soft); margin-top: 10px; text-align: center; line-height: 1.35; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { font-weight: 600; cursor: pointer; font-size: 18px; }
+  details p { margin: 10px 0 0; color: var(--soft); }
+  form { display: grid; gap: 14px; max-width: 560px; }
+  label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+  input, textarea {
+    font: inherit; color: var(--ink); background: var(--field); border: 1px solid var(--line);
+    border-radius: 12px; padding: 11px 13px; width: 100%;
+  }
+  textarea { min-height: 130px; resize: vertical; }
+  input:focus, textarea:focus, summary:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 2px; }
+  .bad { border-color: var(--err); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  button.send { font: inherit; font-weight: 600; border: 0; cursor: pointer; background: var(--accent); color: #fff; border-radius: 14px; padding: 13px 22px; justify-self: start; }
+  #form-status { margin: 0; font-size: 16px; min-height: 1.5em; }
+  #form-status.ok { color: var(--ok); } #form-status.err { color: var(--err); }
+  .mail { font-weight: 600; color: var(--ink); user-select: all; }
+  .contact-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 20px; }
+  .contact-card > p { color: var(--soft); margin: 0 0 16px; }
+  footer { padding-block: 26px 40px; color: var(--soft); font-size: 14px; border-top: 1px solid var(--line); margin-top: 20px; }
+  footer p { margin: 0 0 10px; }
+  .apps { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+  .apps a { display: inline-block; text-decoration: none; background: var(--card); border: 1px solid var(--line); color: var(--ink); border-radius: 99px; padding: 5px 13px; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: minmax(0,1fr); text-align: center; }
+    .lead { margin-inline: auto; }
+    .stores { justify-content: center; }
+    .shot { max-width: 250px; }
+    header img { width: 60px; height: 60px; border-radius: 14px; }
+    header b { font-size: 22px; }
+    h2 { font-size: 24px; }
+    .btn { min-width: 0; flex: 1 1 200px; max-width: 280px; justify-content: center; text-align: left; }
+  }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+
+  .about { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; max-width: 760px; }
+  .about p { margin: 0 0 10px; color: var(--soft); } .about p:last-child { margin-bottom: 0; }
+  .about .motto { color: var(--ink); font-weight: 600; font-style: italic; }
+  .summary { font-size: 18px; color: var(--soft); max-width: 46em; margin: 0 0 22px; }
+  ol.steps { list-style: none; counter-reset: st; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+  ol.steps li { counter-increment: st; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px 16px 62px; position: relative; }
+  ol.steps li::before { content: counter(st); position: absolute; left: 16px; top: 16px; width: 32px; height: 32px; border-radius: 50%;
+    background: var(--accent); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  ol.steps b { display: block; font-size: 17px; line-height: 1.3; margin-bottom: 4px; }
+  ol.steps span { color: var(--soft); font-size: 15.5px; }
+  .others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (min-width: 620px) { .others { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 900px) { .others { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .others a { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; text-decoration: none;
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 10px 14px; color: var(--ink);
+    transition: transform .15s, box-shadow .15s; }
+  .others a:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(20,25,60,.14); }
+  .others img { width: 60px; height: 60px; border-radius: 14px; margin-bottom: 6px; }
+  .others b { font-size: 16px; line-height: 1.25; }
+  .others span { font-size: 13.5px; line-height: 1.35; color: var(--soft); }
+</style>
+<style>header a, footer a { display: inline-block; padding: 6px 0; }</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="planets-icon.png" alt="Planets AR app icon" width="72" height="72">
+    <b>Planets AR<span>by Puzzle Applications</span></b>
+    <a class="home" href="../index.html" aria-label="All Puzzle Applications apps, home page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>All our apps</a>
+  </header>
+
+  <main>
+    <div class="hero wide">
+      <div>
+        <h1>The Solar System,<br><span class="it">in your room.</span></h1>
+        <p class="lead">Tap the floor or a table and the Sun and all eight planets appear around you in augmented reality, orbiting, spinning and labeled. Walk around Saturn&#x27;s rings, lean in close to Jupiter, and find Earth and its Moon.</p>
+        <div class="stores" id="stores">
+          <a class="btn" id="btn-android" data-soon="0" hidden rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11 11.4 2.5 2.5-11.6 6.6 9.1-9.1Zm3.9-3.9 3 1.7c.8.5.8 1.6 0 2.1l-3 1.7-2.7-2.8 2.7-2.7ZM5.5 1.7l11.6 6.6-2.5 2.5-9.1-9.1Z"/></svg><span><small>Get it on</small>Google Play</span></a>
+          <a class="btn" id="btn-ios" data-soon="1" href="https://apps.apple.com/app/id1521122945" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.8 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5Z"/></svg><span><small>Download on the</small>App Store</span></a>
+        </div>
+        <p class="note">Free, with ads · For iPhone and iPad with ARKit</p>
+      </div>
+      <div class="shot">
+        <img src="planets-1.jpg" alt="Planets AR screenshot: The Solar System in your living room" width="1280" height="589">
+      </div>
+    </div>
+
+    <section>
+      <h2>What it is</h2>
+      <p class="summary">Planets AR turns a living room, a classroom or a backyard into a small planetarium. Point your iPhone or iPad at the floor or a table, tap, and the Sun and all eight planets appear around you in augmented reality, orbiting, spinning and labeled. It is for curious children, parents, teachers and anyone who wants to see the planets side by side.</p>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><b>Move the device a little</b><span>Built-in guidance helps the app find the floor or a table.</span></li>
+        <li><b>Tap to place</b><span>The Sun and the planets appear in your room.</span></li>
+        <li><b>Pinch to resize</b><span>Make the whole Solar System bigger or smaller.</span></li>
+        <li><b>Walk around it</b><span>Look from above, from the side or up close. Reset any time.</span></li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>What you will see</h2>
+      <div class="grid">
+        <div class="card"><h3>Solar System mode</h3><p>Place the glowing Sun with Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune, each on its own orbit ring.</p></div>
+        <div class="card"><h3>Single mode</h3><p>Tap anywhere to drop a big planet next to you, picked at random from the planets, the Sun, the Moon and the surface of Venus. Tap again for more.</p></div>
+        <div class="card"><h3>Alive and moving</h3><p>Planets orbit the Sun and spin on their axes, and the Sun lights up the planets around it.</p></div>
+        <div class="card"><h3>Details worth a closer look</h3><p>Saturn with its tilted rings, the Moon circling the Earth, and realistic surface textures.</p></div>
+        <div class="card"><h3>Always labeled</h3><p>A name label above every planet turns to face you, in your own language.</p></div>
+        <div class="card"><h3>Easy to use</h3><p>Tap to place, pinch to resize the Solar System, walk around, and reset to start again.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="gallery land" tabindex="0" aria-label="Planets AR screenshots">
+        <figure><img src="planets-1.jpg" alt="Planets AR screenshot: The Solar System in your living room" width="1280" height="589" loading="lazy"><figcaption>The Solar System in your living room</figcaption></figure>
+        <figure><img src="planets-2.jpg" alt="Planets AR screenshot: Watch the planets orbit the Sun" width="1280" height="589" loading="lazy"><figcaption>Watch the planets orbit the Sun</figcaption></figure>
+        <figure><img src="planets-3.jpg" alt="Planets AR screenshot: Giant planets with real surfaces" width="1280" height="589" loading="lazy"><figcaption>Giant planets with real surfaces</figcaption></figure>
+        <figure><img src="planets-4.jpg" alt="Planets AR screenshot: Tap to place a planet anywhere" width="1280" height="589" loading="lazy"><figcaption>Tap to place a planet anywhere</figcaption></figure>
+        <figure><img src="planets-5.jpg" alt="Planets AR screenshot: Walk around it and pinch to resize" width="1280" height="589" loading="lazy"><figcaption>Walk around it and pinch to resize</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <div class="facts">
+        <div class="card top"><h3>Price</h3><p>Free, with ads.</p></div>
+        <div class="card top"><h3>Optional purchase</h3><p>None. There is nothing to buy.</p></div>
+        <div class="card top"><h3>Languages</h3><p>Planet names and instructions are translated into 30 languages besides English.</p></div>
+        <div class="card top"><h3>Devices</h3><p>iPhone or iPad with iOS 16 or newer that supports ARKit. There is no Android version.</p></div>
+        <div class="card top"><h3>What is new</h3><p>Version 2.2: planet names and instructions in 30+ languages, smoother Saturn rings and softer light on the night side of the planets.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <details open><summary>Is it free? What about ads?</summary><p>Yes. It is free and there is nothing to buy. It shows a banner, and sometimes a full-screen ad when you reset or change mode. Ads are provided by Google AdMob.</p></details>
+      <details><summary>Which devices does it work on?</summary><p>An iPhone or iPad with iOS 16 or newer that supports ARKit (augmented reality).</p></details>
+      <details><summary>Why does it need the camera?</summary><p>Augmented reality shows the planets on top of the live camera picture of your room. The app&#x27;s own code does not save the picture or send it anywhere.</p></details>
+      <details><summary>The planets do not appear. What should I do?</summary><p>Move the device slowly so it can find a flat surface, and make sure the room is well lit. A plain, shiny or very dark floor is harder to detect.</p></details>
+      <details><summary>Are the sizes and distances real?</summary><p>No. Sizes and distances are scaled down so the whole Solar System fits in your room.</p></details>
+      <details><summary>Does it need the internet?</summary><p>The planets are inside the app, and the app has no network code of its own. The ads, provided by Google AdMob, use the connection.</p></details>
+      <details><summary>Can I use it in class?</summary><p>Yes. It is a simple way to show the planets side by side; place the Solar System on a table and let pupils walk around it.</p></details>
+      <details><summary>Is there an Android version?</summary><p>No. Planets AR is for iPhone and iPad only.</p></details>
+      <details><summary>How do I contact you?</summary><p>Use the contact form on this page or write to info@pzlapps.com. Eran reads every message and answers by email.</p></details>
+    </section>
+
+    <section id="about-us">
+      <h2>About us</h2>
+      <div class="about"><p>Puzzle Applications is the small app studio of Eran Katsav, a teacher, a lecturer and a father. He has been building voice apps since 2013.</p><p>It started with Bip it, because there was no voice assistant in his language. SpeakIt came later, as a way to help his own son, who found reading hard. The card and domino games are for people who want a calm, fair game without accounts or coins.</p><p>The apps are free, and Eran reads every message.</p><p class="motto">Simple apps, made with care.</p><p><a href="#contact-us">Write to us</a></p></div>
+    </section>
+
+    <section id="other-apps">
+      <h2>Our other apps</h2>
+      <div class="others">
+        <a href="speakit.html"><img src="speakit-icon.png" alt="" width="60" height="60" loading="lazy"><b>SpeakIt!</b><span>Read-aloud practice for kids</span></a>
+        <a href="vocaller.html"><img src="vocaller-icon.png" alt="" width="60" height="60" loading="lazy"><b>VoCaller</b><span>Say a name, it calls</span></a>
+        <a href="../bipit/"><img src="bipit-icon.png" alt="" width="60" height="60" loading="lazy"><b>Bip it</b><span>Voice commands for calls, texts and navigation</span></a>
+        <a href="translateit.html"><img src="translateit-icon.png" alt="" width="60" height="60" loading="lazy"><b>Translate it</b><span>Speak and translate in 36 languages</span></a>
+        <a href="handfoot.html"><img src="handfoot-icon.png" alt="" width="60" height="60" loading="lazy"><b>Hand &amp; Foot</b><span>Hand and Foot and Canasta, offline</span></a>
+        <a href="mexicantrain.html"><img src="mexicantrain-icon.png" alt="" width="60" height="60" loading="lazy"><b>Mexican Train</b><span>The full dominoes game, offline</span></a>
+        <a href="spitemalice.html"><img src="spitemalice-icon.png" alt="" width="60" height="60" loading="lazy"><b>Spite &amp; Malice</b><span>The Cat and Mouse card game</span></a>
+        <a href="crazyeights.html"><img src="crazyeights-icon.png" alt="" width="60" height="60" loading="lazy"><b>Crazy Eights</b><span>The classic card game, your rules</span></a>
+        <a href="tripleseven.html"><img src="tripleseven-icon.png" alt="" width="60" height="60" loading="lazy"><b>Triple Seven</b><span>Make 7 three ways</span></a>
+        <a href="gatez.html"><img src="gatez-icon.png" alt="" width="60" height="60" loading="lazy"><b>GateZ</b><span>Your gate opens as you arrive</span></a>
+        <a href="appdot.html"><img src="appdot-icon.png" alt="" width="60" height="60" loading="lazy"><b>App.</b><span>Build your own apps. No code.</span></a>
+      </div>
+    </section>
+
+    <section id="contact-us">
+      <h2>Contact us</h2>
+      <div class="contact-card">
+        <p>A question, a problem or an idea? Write to us and we will reply by email.</p>
+        <form id="contact" novalidate>
+          <label>Your name <input type="text" name="name" autocomplete="name" maxlength="80" required></label>
+          <label>Your email <input type="email" name="email" autocomplete="email" maxlength="120" required></label>
+          <label>Message <textarea name="message" rows="5" maxlength="1500" required></textarea></label>
+          <div class="hp" aria-hidden="true"><label>Website (leave empty) <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="send" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="note">Or write to us directly: <span class="mail">info@pzlapps.com</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Planets AR by <a href="../index.html">Puzzle Applications</a> · <a href="/privacy_planets.html">Privacy Policy</a> · <a href="#about-us">About us</a> · <a href="#contact-us">Contact</a></p>
+    <p>© 2026 Puzzle Applications. Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  function setup(id, url, soonText) {
+    var b = document.getElementById(id);
+    if (!b) return null;
+    if (url) { b.href = url; b.hidden = false; b.classList.remove("soon"); return b; }
+    if (b.getAttribute("data-soon") === "1") {
+      b.hidden = false; b.classList.add("soon"); b.removeAttribute("href");
+      b.querySelector("small").textContent = soonText;
+    } else { b.hidden = true; }
+    return b;
+  }
+  var android = setup("btn-android", PLAY_URL, "Coming soon to");
+  var ios = setup("btn-ios", APP_STORE_URL, "Coming soon to the");
+  // Put the visitor's own store first and outline it. No redirect.
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var box = document.getElementById("stores");
+  if (isIOS && ios && APP_STORE_URL) { ios.classList.add("mine"); if (android) box.insertBefore(ios, android); }
+  else if (/Android/.test(ua) && android && PLAY_URL) { android.classList.add("mine"); }
+
+  var form = document.getElementById("contact");
+  if (!form) return;
+  var status = document.getElementById("form-status");
+  function say(text, cls) { status.textContent = text; status.className = cls || ""; }
+  function buildMailto(name, email, message) {
+    var subject = APP_NAME + " - message from " + name;
+    var body = message + "\n\n" + "Name: " + name + "\n" + "Reply to: " + email + "\n" + "Sent from: " + PAGE_URL;
+    return "mailto:" + CONTACT_EMAIL +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body.replace(/\r?\n/g, "\r\n"));
+  }
+  window.buildMailto = buildMailto; // used by the page checks
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var f = form.elements, ok = true;
+    var name = f["name"].value.trim(), email = f["email"].value.trim(), message = f["message"].value.trim();
+    [["name", name.length >= 2], ["email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)], ["message", message.length >= 10]]
+      .forEach(function (c) { f[c[0]].classList.toggle("bad", !c[1]); f[c[0]].setAttribute("aria-invalid", c[1] ? "false" : "true"); if (!c[1]) ok = false; });
+    if (!ok) { say("Please fill in your name, a valid email address and a message of at least 10 characters.", "err"); return; }
+    if (f["website"].value) { say("Thank you! Your message is on its way.", "ok"); form.reset(); return; } // honeypot: bots only
+    if (FORM_ENDPOINT) {
+      say("Sending...", "");
+      var data = new FormData();
+      data.append("app", APP_NAME); data.append("name", name); data.append("email", email);
+      data.append("message", message); data.append("page", PAGE_URL);
+      fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { "Accept": "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); say("Thank you! Your message was sent. We will reply by email.", "ok"); form.reset(); })
+        .catch(function () { say("Sorry, sending did not work. Please write to " + CONTACT_EMAIL + " instead.", "err"); });
+      return;
+    }
+    window.location.href = buildMailto(name, email, message);
+    say("Thank you! Your email app should open now with the message ready. Press Send there. If nothing opens, please write to " + CONTACT_EMAIL + ".", "ok");
+  });
+})();
+</script>
+</body>
+</html>

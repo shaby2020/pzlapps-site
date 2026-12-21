@@ -4,3 +4,4 @@ liftoff.ai, 6b266f26dcb2a039ca711a96, DIRECT, c107d686becd2d77
 rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 inmobi.com, 73f5071adc5e46aa8a368f1dff1cfefe, DIRECT, 83e75a7ae333ca9d
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
+facebook.com, 1737265814499539, DIRECT, c3e20eee3f780d68

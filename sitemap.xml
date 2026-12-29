@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pzlapps.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://pzlapps.com/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://pzlapps.com/bipit/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pzlapps.com/he/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pzlapps.com/apps/speakit.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -14,4 +14,7 @@
   <url><loc>https://pzlapps.com/apps/gatez.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pzlapps.com/apps/planets.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pzlapps.com/apps/appdot.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://pzlapps.com/apps/morsecode.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://pzlapps.com/apps/mancala.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://pzlapps.com/apps/ruler.html</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
